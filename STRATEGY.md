@@ -33,3 +33,5 @@ single line with no leading/trailing spaces, and at most 200
 characters. It writes `entry.txt` under
 `process.env.MAKEFUN_OUTPUT_DIR ?? "/output"` and logs the text, its
 character count, and its word count.
+
+Validated locally before submission.
